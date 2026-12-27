@@ -1,0 +1,5 @@
+payment_id,status,amount_rub
+demo-a,paid,590
+demo-a,paid,590
+demo-b,paid,650
+demo-c,refunded,1290
